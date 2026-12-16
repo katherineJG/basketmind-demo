@@ -5,7 +5,6 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 .env
-.claude/worktrees/
 
 # data and artifacts never go to Git (raw dataset is CC BY 4.0 but kept local)
 data/raw/*
